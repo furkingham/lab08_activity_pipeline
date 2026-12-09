@@ -1,0 +1,13 @@
+# Never commit data or trained models (KVKK, Week 8)
+data/
+*.csv
+!tests/fixtures/*.csv
+model.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
